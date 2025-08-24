@@ -1,0 +1,27 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.checkpoint.ipynb
+
+# Data (keep your db; add other large/raw files if needed)
+data/*.csv
+data/*.zip
+# keep the SQLite DB:
+!data/socioeconomic.db
+
+# Outputs (keep figures; ignore huge logs)
+outputs/*.log

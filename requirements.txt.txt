@@ -1,0 +1,5 @@
+ipython-sql
+pandas
+matplotlib
+seaborn
+prettytable
